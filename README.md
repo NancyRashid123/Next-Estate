@@ -1,6 +1,6 @@
 # 🏡 Next-Estate
 
-A bilingual real estate platform built with Next.js, allowing users to browse property listings, view property details, authenticate securely, and manage their own listings.
+A real estate platform built with Next.js, allowing users to browse property listings, view property details, authenticate securely, and manage their own listings.
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://next-estate-plum.vercel.app/)
 
@@ -10,50 +10,45 @@ A bilingual real estate platform built with Next.js, allowing users to browse pr
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
 
-<!-- TODO: add 2-3 screenshots here, e.g. home page, property details, Arabic version -->
-<!-- ![Home](./docs/home.png) -->
-
 ## ✨ Features
 
 ### Property Discovery
+
 - Browse property listings.
 - Open dedicated pages with detailed property information.
 - Explore properties through listing and marketplace pages.
 
 ### Authentication & Authorization
+
 - Email-based authentication.
 - Google sign-in using OAuth.
 - Session-based authentication powered by Better Auth.
 - Protected property-management functionality for authenticated users.
 
 ### Property Management
+
 - Create property listings associated with their authenticated owner.
 - Store and manage property images with Cloudinary.
 - Send property inquiries by email using Resend and React Email.
 
-### Localization & User Experience
-- English and Arabic language support using next-intl.
+### User Experience
+
 - Responsive layouts for desktop and mobile screens.
 - Client-side state management with Zustand.
 
 ## 🧰 Tech Stack
 
-| Area | Technologies |
-| --- | --- |
+| **Area** | **Technologies** |
+|---|---|
 | Framework | Next.js, React, TypeScript |
 | Styling | Tailwind CSS |
 | Database | PostgreSQL (Neon) |
 | ORM | Prisma |
 | Authentication | Better Auth, Google OAuth |
 | State Management | Zustand |
-| Internationalization | next-intl |
 | Image Management | Cloudinary |
 | Email | Resend, React Email |
 | Deployment | Vercel |
-
-## 🌍 Internationalization
-
-The application supports both English and Arabic. Locale-aware routing and translation messages are managed with next-intl.
 
 ## 🗄️ Data Model
 
@@ -66,7 +61,7 @@ The application uses Prisma with PostgreSQL. Its data layer includes authenticat
 - Node.js
 - npm or pnpm
 - A PostgreSQL database
-- Credentials for the external services used by the application, such as Google OAuth, Cloudinary, and Resend
+- Credentials for the external services used by the application, such as Google OAuth, Cloudinary, and Resend.
 
 ### Installation
 
@@ -83,8 +78,6 @@ Create a `.env` file in the root directory of the project and add the following 
 ```env
 # Database
 DATABASE_URL="your_database_url"
-
-# Direct (unpooled) connection for Prisma CLI
 DATABASE_URL_UNPOOLED="your_unpooled_database_url"
 
 # Better Auth
